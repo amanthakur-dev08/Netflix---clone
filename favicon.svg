@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="leftBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B1060F"/>
+      <stop offset="100%" stop-color="#9A040C"/>
+    </linearGradient>
+    <linearGradient id="rightBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A040C"/>
+      <stop offset="100%" stop-color="#B1060F"/>
+    </linearGradient>
+    <linearGradient id="shadowDown" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shadowUp" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F40612"/>
+      <stop offset="50%" stop-color="#E50914"/>
+      <stop offset="100%" stop-color="#D00711"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="10" fill="#000000"/>
+  <path d="M16 8h11v48c-3.7-.3-7.4-.5-11-.5V8z" fill="url(#leftBar)"/>
+  <path d="M37 8h11v47.5c-3.6 0-7.3.2-11 .5V8z" fill="url(#rightBar)"/>
+  <polygon points="16,8 27,32.9 27,44 16,18" fill="url(#shadowDown)"/>
+  <polygon points="37,30.4 48,55.6 48,44 37,19" fill="url(#shadowUp)"/>
+  <path d="M16 8h11.2L48 55.6c-3.8-.3-7.5-.5-11.2-.6L16 8z" fill="url(#ribbon)"/>
+</svg>

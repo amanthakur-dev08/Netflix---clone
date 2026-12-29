@@ -1,358 +1,600 @@
-*{
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
-#top{  
-    align-items: center;
-    display:flex;
-    justify-content: space-between;
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, Arial, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
 }
 
-#logo{
-     height: 3rem;
-     padding: 10px 2px 2px 150px;
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
-#right{
-    padding: 2rem 9rem 1rem 50rem;
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+/* Header & Hero */
+#top1 {
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.78) 0%,
+            rgba(0, 0, 0, 0.45) 45%,
+            rgba(0, 0, 0, 0.88) 100%
+        ),
+        url("BACK1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: clamp(500px, 82vh, 720px);
+    display: flex;
+    flex-direction: column;
+}
+
+#top {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: clamp(1rem, 2.5vw, 1.5rem);
+    padding-bottom: clamp(1rem, 2.5vw, 1.5rem);
 }
-#option{
-     
-    height: 2rem;
-    width: 8rem;
-    background-color: transparent;
-    color: white;
+
+#logo {
+    display: block;
+    height: clamp(1.6rem, 3.2vw, 2.5rem);
+    width: auto;
+}
+
+#right {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.5rem, 1.5vw, 1rem);
+    flex-shrink: 0;
+}
+
+.lang-select {
+    height: 2.1rem;
+    min-width: 6.2rem;
+    padding: 0 0.75rem;
+    background-color: rgba(20, 20, 20, 0.75);
+    color: #ffffff;
     font-weight: 500;
-    border: 0.5px solid white;
-    border-radius: 0.2rem;
-    font-size: 17px;
-     
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 0.25rem;
+    font-size: 0.95rem;
+    cursor: pointer;
 }
-#sign{
-    width:5rem;
-    height: 2rem;
+
+.option-color {
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.sign-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.1rem;
+    padding: 0 1rem;
     background-color: #e50914;
-    border: 0px;
-    border-radius: 2px;
-    
-}
-#sign2{
-    color:white;
+    color: #ffffff;
     text-decoration: none;
-    font-weight: 550;
-    font-family: "Netflix Sans", Arial, sans-serif;
-    font-size: 15px;
-    border-radius: 0.2rem ;
-}
- 
-
-#top1 {
-    background-image: url(BACK1.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100%;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 0.25rem;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
 }
 
- 
-#middle{
-    padding: 170px;
-    padding-bottom: 0%;
-
+.sign-btn:hover {
+    background-color: #c11119;
 }
+
+#middle {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: clamp(2.5rem, 7vw, 6rem);
+    padding-bottom: clamp(4.5rem, 10vw, 7.5rem);
+}
+
 .hero-title {
-  font-family: "Netflix Sans", Arial, sans-serif;
-  font-size: 57px;
-  font-weight: 780;
-  line-height: 1.15;
-  letter-spacing: -0.5px;
-  color: #e5e5e5;
-  text-align: center;
-  margin: 0;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    margin: 0;
+    max-width: 720px;
 }
 
 .hero-subtitle {
-  font-family: "Netflix Sans", Arial, sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.5;
-  color: #e5e5e5;
-  text-align: center;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-weight: 600;
+    line-height: 1.5;
+    color: #e5e5e5;
+    margin: 1rem 0 0;
 }
+
 .email-text {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 18px;
-  font-weight: 350;
-  line-height: 1.5;
-  color: #e5e5e5;
-  text-align: center;
-
-  margin: 20px auto 0;
-  max-width: 600px;
-}
-     
-
-#bottom{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 16px;
-    gap: 10px;
-    padding-bottom: 130px;
-}
-
-#email{
-    height: 3.5rem;
-    width: 24rem;
-    display: flex;
-    justify-content:start;
-    align-items: center;
-    background-color: transparent;
-    padding-left: 1rem;
-    font-size: 17px;
-    color: white;
-    border: solid white 2px;
-    margin: 0%;
-    border-radius: 0.3rem;
-}
-#buttom{
-    height: 10px;
-    width: 10rem;
-    text-decoration: none;
-    font-size: 1.125rem;
-}
-#link{
-    height: 3.9rem;
-    width: 14rem;
-    display: flex;
-    align-items: center;
-    background-color: #e50914;
-    margin: 0%;
-    border: 0;
-     border-radius: 0.3rem
-}
-.link{
-    text-decoration: none;
-    font-size: 1.5rem;
-    color: white;
-    padding-left: 1rem;
-    font-weight: 700;
-}
-.curve-section {
-  position: relative;
-  overflow: hidden;
-}
-
-.curve-section::before {
-  content: "";
-  position: absolute;
-  top: -70px;
-  left: -5%;
-  width: 110%;
-  height: 100px;
-  border: 4px solid #e50914;
-  border-radius: 50%;
-}
-#down{
-    margin: 0%;
-    height: 2200px;
-   
-}
-.trend  {
-    padding-left: 8.7rem;
-    padding-top: 5rem; 
-}
-.gradient{
-    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
-}
-.headbot{
-    font-family: Arial, Helvetica, sans-serif;
-    color: white;
-    margin-top: 0%;
-}
-.Questions{
-    font-family: "Netflix Sans", Arial, sans-serif;
-    border: 1px;
-    background-color: #2d2d2d;
-    width: 80%;
-    height: 4.5rem;
-    margin-left: 8.7rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.headss{
-    padding-left: 2rem;
-    color: white;
-    font-size: 23px;
+    font-size: clamp(0.95rem, 1.6vw, 1.05rem);
     font-weight: 400;
+    line-height: 1.5;
+    color: #e5e5e5;
+    text-align: center;
+    margin: 1.5rem auto 0;
+    max-width: 600px;
 }
 
-#Trending-photos{
+.email-form {
     display: flex;
     justify-content: center;
-    align-items: center;
-    
-   
-}
-.photo1{
-    height: 250px;
-    width: 190px;
-    background-image:url(trend1.webp);
-    /* margin-left: 9.5rem; */
-    border-radius: 0.5rem;
-    font-size: 60px;
-    
-    font-weight: 800;
-}
-.photo2{
-    background-image: url(02-irumudi.jpg);
-    margin-left: 2.7rem;
-    border-radius: 0.5rem;
-    height: 250px;
-    width: 190px;
-    
+    align-items: stretch;
+    gap: 0.6rem;
+    width: 100%;
+    max-width: 620px;
+    margin: 1rem auto 0;
 }
 
-.photo3{
-    background-image: url(03-modha-rathri.jpg);
-    margin-left: 2.7rem;
-    border-radius: 0.5rem;
-    height: 250px;
-    width: 190px;
+.email-form-wide {
+    max-width: 760px;
 }
 
-.photo4{
-    background-image: url(04-dhamaal-4.jpg);
-    margin-left: 2.7rem;
-    border-radius: 0.5rem;
-    height: 250px;
-    width: 190px;
-}
-
-.photo5{
-    background-image: url(05-lust-stories-3.jpg);
-    margin-left: 2.7rem;
-    border-radius: 0.5rem;
-    height: 250px;
-    width: 190px;   
-}
-
-.number{
-    line-height: 3.3;
-     
-     
-    font-size: 110px;
-    font-family: 'Arial Black', sans-serif;
-    color: black;
-    -webkit-text-stroke: 1px white; /* Yeh line white border banati hai */
-    margin: -1.5rem;
-    height: 3px;
-}
-
-#flex{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    padding-left: 2rem;
-    padding-right: 2rem;
-    
-
-}
-
-.content{
-    border: 1px solid black;
-    border-radius: 0.7rem;
-    /* flex: 1; */
-    height: 16rem;
-    width: 18rem;
-    padding: 1rem;
-    background-color: #1e162a;
-    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
-}
-.h3{
-    font-size: 22px; 
-    margin-top: 0.8rem;
-    color: white;
-}
-
-.p{
-    font-size: 15px;
-    color: #FFFFFFB3;
-}
-
-#email2{
+.email-input {
+    flex: 1 1 auto;
+    min-width: 0;
     height: 3.5rem;
-    width: 35rem;
-    display: flex;
-    justify-content:start;
+    padding: 0 1rem;
+    background-color: rgba(22, 22, 22, 0.75);
+    color: #ffffff;
+    font-size: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 0.25rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.email-input::placeholder {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.email-input:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25);
+}
+
+.get-started-btn {
+    flex: 0 0 auto;
+    display: inline-flex;
     align-items: center;
-    background-color: transparent;
-    padding-left: 1rem;
-    font-size: 17px;
-    color: white;
-    border: solid white 2px;
-    margin: 0%;
-    border-radius: 0.3rem;
-    
+    justify-content: center;
+    gap: 0.6rem;
+    height: 3.5rem;
+    padding: 0 1.6rem;
+    background-color: #e50914;
+    color: #ffffff;
+    border: 0;
+    border-radius: 0.25rem;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
 }
 
-footer{
-   
-    font-size: 18px;
-   color: #FFFFFFB3;
-   font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
-    
-     
-}
-.unorder{
-    list-style-type: none; 
-}
-#footer1{
-    display: flex;
-    margin-top: 1.1rem;
-  
-    
-    align-items: center;
-    gap: 10rem;  
-}
-.list-item{
-    font-size: 14.5px;
-    padding-top: 1rem ;
-    color: #FFFFFFB3;
-    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+.get-started-btn:hover {
+    background-color: #c11119;
 }
 
-#footer-button{
-    padding-left: 8.7rem;
-    padding-top: 3rem;
-    
+.chevron {
+    font-size: 1.8rem;
+    line-height: 1;
+    margin-top: -0.15rem;
 }
 
-#option-color{
-    color: black;
-    
+/* Main Content */
+#down {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 2.5rem;
 }
 
-#footer-line{
-    padding-top: 2.3rem;
-    color: #FFFFFFB3;
-    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
-    font-size: 15px;
+.curve-wrapper {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    margin-top: -28px;
 }
 
 #curve-line {
-    width: 100%;
-    height: 70px;
-    border-top: 4px solid #d41472;
+    position: absolute;
+    top: 0;
+    left: -12%;
+    width: 124%;
+    height: 180px;
+    border-top: 4px solid transparent;
     border-radius: 50%;
-    position: relative;
-    top: -35px;
-    
+    background:
+        radial-gradient(50% 60% at 50% 0%, rgba(64, 97, 231, 0.42) 0%, rgba(0, 0, 0, 0) 75%) padding-box,
+        linear-gradient(#000000, #000000) padding-box,
+        linear-gradient(
+            90deg,
+            rgba(33, 13, 22, 1) 12%,
+            rgba(184, 40, 105, 1) 35%,
+            rgba(229, 9, 20, 1) 50%,
+            rgba(184, 40, 105, 1) 65%,
+            rgba(33, 13, 22, 1) 88%
+        ) border-box;
 }
 
- 
- 
+.gradient {
+    background-color: transparent;
+}
 
+.section {
+    padding-top: clamp(1.75rem, 4vw, 3.25rem);
+}
+
+.headbot {
+    font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 1.25rem;
+}
+
+/* Trending Now */
+#Trending-photos {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.25rem, 2.8vw, 2.4rem);
+    overflow-x: auto;
+    padding: 0.75rem 0.75rem 1.75rem 2rem;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: #4a4a4a transparent;
+}
+
+#Trending-photos::-webkit-scrollbar {
+    height: 6px;
+}
+
+#Trending-photos::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#Trending-photos::-webkit-scrollbar-thumb {
+    background-color: #4a4a4a;
+    border-radius: 999px;
+}
+
+.trend-card {
+    position: relative;
+    flex: 1 0 140px;
+    max-width: 210px;
+    aspect-ratio: 3 / 4;
+    border-radius: 0.5rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    scroll-snap-align: start;
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+.trend-card:hover {
+    transform: scale(1.04);
+}
+
+.photo1 {
+    background-image: url("trend1.webp");
+}
+
+.photo2 {
+    background-image: url("02-irumudi.jpg");
+}
+
+.photo3 {
+    background-image: url("03-modha-rathri.jpg");
+}
+
+.photo4 {
+    background-image: url("04-dhamaal-4.jpg");
+}
+
+.photo5 {
+    background-image: url("05-lust-stories-3.jpg");
+}
+
+.number {
+    position: absolute;
+    bottom: -0.08em;
+    left: -0.26em;
+    font-size: clamp(3.75rem, 6vw, 5.75rem);
+    font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 900;
+    line-height: 0.9;
+    color: #000000;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.92);
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+    user-select: none;
+    pointer-events: none;
+}
+
+/* More Reasons to Join */
+#flex {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 16.5rem;
+    padding: 1.5rem 1.25rem 1.25rem;
+    border-radius: 1rem;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.h3 {
+    font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0 0 0.75rem;
+    color: #ffffff;
+}
+
+.p {
+    font-size: 0.98rem;
+    line-height: 1.45;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.content-icon {
+    width: 68px;
+    height: 68px;
+    align-self: flex-end;
+    margin-top: 1.25rem;
+    flex-shrink: 0;
+}
+
+/* FAQ */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.Questions {
+    background-color: #2d2d2d;
+    width: 100%;
+    min-height: clamp(4rem, 7vw, 5.2rem);
+    padding: 1rem clamp(1.1rem, 2.5vw, 1.75rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.Questions:hover {
+    background-color: #414141;
+}
+
+.headss {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.plus-icon {
+    color: #ffffff;
+    font-size: clamp(1.85rem, 3vw, 2.5rem);
+    font-weight: 300;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.cta-bottom {
+    padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.cta-bottom .email-text {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.95rem;
+    padding-top: 1.5rem;
+    padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.footer-call {
+    margin-bottom: 1.75rem;
+    font-size: 1rem;
+}
+
+.footer-call a {
+    color: inherit;
+}
+
+#footer1 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem 1.5rem;
+}
+
+.unorder {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.list-item {
+    padding: 0.45rem 0;
+    font-size: 0.9rem;
+}
+
+.list-item a {
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.list-item a:hover {
+    color: #ffffff;
+}
+
+#footer-button {
+    padding-top: 2rem;
+}
+
+.footer-line {
+    padding-top: 1.5rem;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.9rem;
+}
+
+.footer-note {
+    padding-top: 0.9rem;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    #flex {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .content {
+        min-height: 13.5rem;
+    }
+
+    #Trending-photos {
+        justify-content: flex-start;
+    }
+
+    .trend-card {
+        flex: 0 0 165px;
+    }
+}
+
+/* Small Tablet / Large Phone */
+@media (max-width: 768px) {
+    #footer1 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .trend-card {
+        flex: 0 0 145px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .desktop-break {
+        display: none;
+    }
+
+    .email-form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+
+    .email-input,
+    .get-started-btn {
+        width: 100%;
+    }
+
+    .get-started-btn {
+        align-self: center;
+        width: auto;
+        min-width: 11.5rem;
+        padding-inline: 1.75rem;
+    }
+
+    #flex {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        min-height: 0;
+    }
+
+    .content-icon {
+        width: 58px;
+        height: 58px;
+        margin-top: 0.9rem;
+    }
+
+    .lang-select {
+        min-width: 5.5rem;
+        font-size: 0.88rem;
+        padding: 0 0.5rem;
+    }
+
+    .sign-btn {
+        padding: 0 0.85rem;
+        font-size: 0.85rem;
+    }
+
+    .trend-card {
+        flex: 0 0 132px;
+    }
+
+    .number {
+        left: -0.22em;
+        font-size: 3.5rem;
+    }
+}
+
+@media (max-width: 380px) {
+    #footer1 {
+        grid-template-columns: 1fr;
+    }
+
+    #logo {
+        height: 1.35rem;
+    }
+
+    .lang-select {
+        min-width: 4.9rem;
+        padding: 0 0.35rem;
+    }
+}
